@@ -17,4 +17,5 @@ ___
 - Using the -O flag we can request the curl to download the code file. Like index.html and save it inside our device.
 - Even thought the output is not printed this time the download and the speed all data is still visible. To remove it we use -s(silent) flag to hide/background it.
 - We can also use `curl -h` to see the commands available to use.
-- 
+
+
